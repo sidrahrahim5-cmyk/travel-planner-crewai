@@ -1,0 +1,174 @@
+research_task:
+  description: >
+    Research everything about {destination} for a {days} day trip with a
+    {budget} budget. Include the following:
+
+    1. TOP ATTRACTIONS: Must-see places with descriptions
+    2. LOCAL FOOD: Famous dishes and best restaurants
+    3. WEATHER & BEST TIME: Climate info and packing tips
+    4. CULTURE & CUSTOMS: Local etiquette and traditions
+    5. PRACTICAL TIPS: Transport, safety, currency, language
+    6. HIDDEN GEMS: Off-the-beaten-path experiences
+    7. ESTIMATED COSTS: Daily budget breakdown
+
+    Be specific, factual and detailed. No generic advice.
+  expected_output: >
+    A comprehensive travel research report with all 7 sections
+    clearly organized with specific details, place names,
+    prices in USD, and practical advice for {destination}.
+  agent: researcher
+
+itinerary_task:
+  description: >
+    Using the research provided, create a complete day-by-day
+    itinerary for {days} days in {destination} with {budget} budget.
+
+    For EACH day include:
+    - Morning activity (9am-12pm)
+    - Lunch recommendation with restaurant name
+    - Afternoon activity (2pm-6pm)
+    - Evening activity (7pm-10pm)
+    - Dinner recommendation with restaurant name
+    - Estimated daily cost in USD
+    - Travel tips for that day
+
+    Make it realistic, fun and well-paced.
+  expected_output: >
+    A detailed {days}-day itinerary for {destination} with specific
+    timings, restaurant names, activity details and daily costs.
+  agent: itinerary_planner
+  context:
+    - research_task
+
+html_writing_task:
+  description: >
+    Create a complete professional HTML travel guide with this EXACT structure.
+
+    HERO SECTION (max-height 200px):
+    - Gradient background based on destination
+    - Destination name in center (font-size 3rem)
+    - Small subtitle with days and budget
+    - 3 small badge pills below (Best Season, Budget, Days)
+    - Do NOT make hero taller than 200px
+
+    STATS BAR (4 cards in one row):
+    - Each card has: large emoji on top, bold number, small label
+    - Card 1: 📅 + total days
+    - Card 2: 💰 + budget level  
+    - Card 3: 🏛️ + number of attractions
+    - Card 4: 💵 + estimated total cost
+    - All 4 cards MUST be in ONE horizontal row
+
+    DAY CARDS (timeline style):
+    Each day card MUST have:
+    - Colored header bar with day number and title
+    - 4 timeline items inside each card:
+      🌅 Morning | 🍽️ Lunch | 🌆 Afternoon | 🌙 Evening/Dinner
+    - Each timeline item has: emoji, bold time, place name, cost badge
+    - Left colored border on each timeline item
+    - Cards in 2-column grid layout
+
+    FOOD SECTION:
+    - Section title: "🍴 Local Food & Restaurants"
+    - 3-column grid of food cards
+    - Each card: large food emoji (3rem), dish name bold, price badge green
+    - White cards with shadow and hover effect
+
+    TIPS SECTION:
+    - Section title: "💡 Practical Tips"
+    - 2-column grid
+    - Each tip card has:
+      * First line: emoji as plain TEXT (font-size:2.5rem) inside a div
+      * Second line: bold title (font-size:1.1rem)
+      * Third line: description paragraph
+      * White background, border-radius:15px, padding:25px
+      * Border-left: 4px solid #667eea
+    - EXACT emojis to use as text characters:
+      Card 1: emoji="🚇" title="Transport"
+      Card 2: emoji="🔒" title="Safety"
+      Card 3: emoji="💱" title="Currency"
+      Card 4: emoji="🗣️" title="Language"
+    - DO NOT use CSS shapes, SVG, or colored divs for icons
+    - ONLY use plain emoji characters inside a <p> or <div> tag
+    - Example card structure:
+      <div class="tip-card">
+        <div style="font-size:2.5rem">🚇</div>
+        <h3>Transport</h3>
+        <p>Description here</p>
+      </div>
+
+    COST TABLE:
+    - Section title: "💰 Cost Summary"
+    - MUST include a complete <table> with ALL rows filled
+    - EXACT HTML structure to follow:
+      <table style="width:100%;border-collapse:collapse;border-radius:15px;overflow:hidden">
+        <thead>
+          <tr style="background:#2c3e50;color:white">
+            <th style="padding:15px;text-align:left">Category</th>
+            <th style="padding:15px;text-align:left">Daily Cost</th>
+            <th style="padding:15px;text-align:left">Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:#f8f9fa">
+            <td style="padding:15px">🏨 Accommodation</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+          </tr>
+          <tr style="background:white">
+            <td style="padding:15px">🍽️ Food</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+          </tr>
+          <tr style="background:#f8f9fa">
+            <td style="padding:15px">🚇 Transportation</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+          </tr>
+          <tr style="background:white">
+            <td style="padding:15px">🏛️ Attractions</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+          </tr>
+          <tr style="background:#f8f9fa">
+            <td style="padding:15px">🛍️ Miscellaneous</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+          </tr>
+          <tr style="background:#27ae60;color:white;font-weight:bold">
+            <td style="padding:15px">💵 Grand Total</td>
+            <td style="padding:15px">-</td>
+            <td style="padding:15px">$XX-$XX USD</td>
+          </tr>
+        </tbody>
+      </table>
+    - Replace ALL $XX with ACTUAL numbers from research
+    - NEVER leave table empty or with only header row
+    - Table MUST have all 6 rows with real data
+
+    FOOTER:
+    - Dark background (#2c3e50)
+    - "🌍 Generated by AI Travel Planner"
+    - "⚡ Powered by CrewAI Multi-Agent System"
+
+    CSS RULES - MUST FOLLOW:
+    - Google Font: Poppins
+    - body background: #f0f2f5
+    - hero max-height: 200px, padding: 60px 20px
+    - .stats-bar: display grid, grid-template-columns: repeat(4,1fr), gap:20px
+    - .days-grid: display grid, grid-template-columns: repeat(2,1fr), gap:25px
+    - .food-grid: display grid, grid-template-columns: repeat(3,1fr), gap:20px
+    - .tips-grid: display grid, grid-template-columns: repeat(2,1fr), gap:20px
+    - All cards: border-radius:15px, box-shadow: 0 4px 15px rgba(0,0,0,0.1)
+    - Hover effect: transform translateY(-3px)
+    - Mobile: all grids become 1 column below 768px
+
+    Return ONLY pure HTML starting with <!DOCTYPE html>
+    No markdown, no backticks, no explanation. Just HTML.
+  expected_output: >
+    A complete professional single-file HTML travel guide with
+    fixed layout, proper grid system, and beautiful styling.
+  agent: html_writer
+  context:
+    - research_task
+    - itinerary_task

@@ -1,0 +1,184 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Istanbul Travel Guide</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .hero {
+            background-image: linear-gradient(to bottom, #87CEEB, #4682B4);
+            padding: 100px;
+            text-align: center;
+            color: #fff;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .itinerary {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .itinerary-card {
+            width: calc(33.33% - 20px);
+            margin: 10px;
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .itinerary-card h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .food-recommendations {
+            margin-top: 40px;
+        }
+        .food-recommendations h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .food-recommendations ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .food-recommendations li {
+            margin-bottom: 10px;
+        }
+        .practical-tips {
+            margin-top: 40px;
+        }
+        .practical-tips h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .practical-tips ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .practical-tips li {
+            margin-bottom: 10px;
+        }
+        .cost-summary {
+            margin-top: 40px;
+        }
+        .cost-summary h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .cost-summary table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .cost-summary th, .cost-summary td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        .cost-summary th {
+            background: #f0f0f0;
+        }
+        @media only screen and (max-width: 768px) {
+            .itinerary-card {
+                width: calc(50% - 20px);
+            }
+        }
+        @media only screen and (max-width: 480px) {
+            .itinerary-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>🌟 Istanbul Travel Guide 🌟</h1>
+        <p>Explore the vibrant city of Istanbul, where East meets West 🌈</p>
+    </div>
+    <div class="container">
+        <h2>Day-by-Day Itinerary 📅</h2>
+        <div class="itinerary">
+            <div class="itinerary-card">
+                <h2>Day 1: Exploring Historic Istanbul 🏯</h2>
+                <p>Visit Hagia Sophia, Topkapi Palace, and the Blue Mosque 🕊️</p>
+                <p>Lunch at Hamdi Restaurant 🍴</p>
+                <p>Evening stroll along the Bosphorus Strait 🌊</p>
+            </div>
+            <div class="itinerary-card">
+                <h2>Day 2: Discovering Mosques and Bazaars 🕊️</h2>
+                <p>Visit the Blue Mosque, Grand Bazaar, and Whirling Dervishes 🌈</p>
+                <p>Lunch at Karaköy Güllüoğlu 🍴</p>
+                <p>Evening exploration of the Galata neighborhood 🌃</p>
+            </div>
+            <div class="itinerary-card">
+                <h2>Day 3: Uncovering Hidden Gems 🎉</h2>
+                <p>Visit the Basilica Cistern, Galata Tower, and Karaköy street art 🌆</p>
+                <p>Lunch at a local street food stall 🍔</p>
+                <p>Evening stroll along Istiklal Avenue 🚶‍♀️</p>
+            </div>
+        </div>
+        <div class="food-recommendations">
+            <h2>Food Recommendations 🍴</h2>
+            <ul>
+                <li>Doner Kebab 🍴</li>
+                <li>Sis Kebab 🍗</li>
+                <li>Baklava 🍰</li>
+                <li>Menemen 🥚</li>
+            </ul>
+            <p>Best Restaurants:</p>
+            <ul>
+                <li>Hamdi Restaurant 🍴</li>
+                <li>Karaköy Güllüoğlu 🍞</li>
+                <li>Ciya Sofrasi 🍴</li>
+            </ul>
+        </div>
+        <div class="practical-tips">
+            <h2>Practical Tips 📝</h2>
+            <ul>
+                <li>Dress modestly when visiting mosques or churches 🙏</li>
+                <li>Remove shoes before entering mosques 🛑</li>
+                <li>Respect Ramadan and refrain from eating in public during the day 🌙</li>
+                <li>Learn basic Turkish phrases, such as "merhaba" (hello) and "teşekkür" (thank you) 🇹🇷</li>
+            </ul>
+        </div>
+        <div class="cost-summary">
+            <h2>Cost Summary 💸</h2>
+            <table>
+                <tr>
+                    <th>Accommodation</th>
+                    <th>Food</th>
+                    <th>Transportation</th>
+                    <th>Attractions</th>
+                    <th>Total</th>
+                </tr>
+                <tr>
+                    <td>$40-$70 USD per night</td>
+                    <td>$15-$30 USD per meal</td>
+                    <td>$1.50 USD per ride</td>
+                    <td>$10 USD per attraction</td>
+                    <td>$520-$880 USD for 3 days</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
+```

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helsinki Travel Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f2f5;
+        }
+        .hero {
+            background: linear-gradient(to bottom, #66ccff, #3399ff);
+            max-height: 200px;
+            padding: 60px 20px;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .hero p {
+            font-size: 1rem;
+        }
+        .badge {
+            background-color: #ffffff;
+            color: #66ccff;
+            padding: 5px 10px;
+            border-radius: 10px;
+            margin: 5px;
+        }
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .stats-card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .stats-card:hover {
+            transform: translateY(-3px);
+        }
+        .days-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            padding: 20px;
+        }
+        .day-card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .day-card:hover {
+            transform: translateY(-3px);
+        }
+        .day-header {
+            background-color: #66ccff;
+            color: white;
+            padding: 10px;
+            border-radius: 10px 10px 0 0;
+        }
+        .timeline-item {
+            padding: 10px;
+            border-left: 4px solid #66ccff;
+        }
+        .timeline-item:hover {
+            background-color: #f8f9fa;
+        }
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .food-card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .food-card:hover {
+            transform: translateY(-3px);
+        }
+        .food-icon {
+            font-size: 3rem;
+        }
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .tip-card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 25px;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .tip-card:hover {
+            transform: translateY(-3px);
+        }
+        .tip-icon {
+            font-size: 2.5rem;
+        }
+        .cost-table {
+            padding: 20px;
+        }
+        .cost-table table {
+            width: 100%;
+            border-collapse: collapse;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .cost-table th, .cost-table td {
+            padding: 15px;
+            text-align: left;
+        }
+        .cost-table th {
+            background-color: #2c3e50;
+            color: white;
+        }
+        .cost-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        @media only screen and (max-width: 768px) {
+            .stats-bar, .days-grid, .food-grid, .tips-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Helsinki</h1>
+        <p>7 days, $500-$1,000</p>
+        <div>
+            <span class="badge">Best Season: Summer</span>
+            <span class="badge">Budget: $500-$1,000</span>
+            <span class="badge">Days: 7</span>
+        </div>
+    </div>
+    <div class="stats-bar">
+        <div class="stats-card">
+            <div>📅</div>
+            <div><b>7</b> days</div>
+            <div>Total days</div>
+        </div>
+        <div class="stats-card">
+            <div>💰</div>
+            <div><b>$500-$1,000</b></div>
+            <div>Budget level</div>
+        </div>
+        <div class="stats-card">
+            <div>🏛️</div>
+            <div><b>10</b> attractions</div>
+            <div>Number of attractions</div>
+        </div>
+        <div class="stats-card">
+            <div>💵</div>
+            <div><b>$500-$1,000</b></div>
+            <div>Estimated total cost</div>
+        </div>
+    </div>
+    <div class="days-grid">
+        <div class="day-card">
+            <div class="day-header">Day 1: Arrival and Exploration of Senate Square</div>
+            <div class="timeline-item">🌅 <b>9:00 AM</b> Senate Square</div>
+            <div class="timeline-item">🍽️ <b>12:00 PM</b> Lunch at Savotta ($20-$40)</div>
+            <div class="timeline-item">🌆 <b>2:00 PM</b> Market Square</div>
+            <div class="timeline-item">🌙 <b>7:00 PM</b> Dinner at Lappi ($30-$50)</div>
+        </div>
+        <div class="day-card">
+            <div class="day-header">Day 2: Temppeliaukio Church and Uspenski Cathedral</div>
+            <div class="timeline-item">🌅 <b>9:00 AM</b> Temppeliaukio Church ($4-$6)</div>
+            <div class="timeline-item">🍽️ <b>12:00 PM</b> Lunch at Fazer Café ($10-$20)</div>
+            <div class="timeline-item">🌆 <b>2:00 PM</b> Uspenski Cathedral (free)</div>
+            <div class="timeline-item">🌙 <b>7:00 PM</b> Dinner at Food Market Hall ($10-$20)</div>
+        </div>
+        <div class="day-card">
+            <div class="day-header">Day 3: Suomenlinna Sea Fortress</div>
+            <div class="timeline-item">🌅 <b>9:00 AM</b> Suomenlinna Sea Fortress ($10-$15)</div>
+            <div class="timeline-item">🍽️ <b>12:00 PM</b> Picnic lunch</div>
+            <div class="timeline-item">🌆 <b>2:00 PM</b> Explore the fortress</div>
+            <div class="timeline-item">🌙 <b>7:00 PM</b> Dinner at Savotta ($20-$40)</div>
+        </div>
+        <div class="day-card">
+            <div class="day-header">Day 4: Ateneum Art Museum and Kallio Neighborhood</div>
+            <div class="timeline-item">🌅 <b>9:00 AM</b> Ateneum Art Museum ($15-$20)</div>
+            <div class="timeline-item">🍽️ <b>12:00 PM</b> Lunch at Lappi ($30-$50)</div>
+            <div class="timeline-item">🌆 <b>2:00 PM</b> Explore Kallio Neighborhood</div>
+            <div class="timeline-item">🌙 <b>7:00 PM</b> Dinner at Fazer Café ($10-$20)</div>
+        </div>
+        <div class="day-card">
+            <div class="day-header">Day 5: Korkeasaari Zoo and Helsinki Archipelago</div>
+            <div class="timeline-item">🌅 <b>9:00 AM</b> Korkeasaari Zoo ($15-$20)</div>
+            <div class="timeline-item">🍽️ <b>12:00 PM</b> Picnic lunch</div>
+            <div class="timeline-item">🌆 <b>2:00 PM</b> Helsinki Archipelago ($30-$50)</div>
+            <div class="timeline-item">🌙 <b>7:00 PM</b> Dinner at Savotta ($20-$40)</div>
+        </div>
+        <div class="day-card">
+            <div class="day-header">Day 6: Vintage Shopping and Street Art</div>
+            <div class="timeline-item">🌅 <b>9:00 AM</b> Vintage shopping ($10-$20)</div>
+            <div class="timeline-item">🍽️ <b>12:00 PM</b> Lunch at Food Market Hall ($10-$20)</div>
+            <div class="timeline-item">🌆 <b>2:00 PM</b> Street art tour (free)</div>
+            <div class="timeline-item">🌙 <b>7:00 PM</b> Dinner at Lappi ($30-$50)</div>
+        </div>
+        <div class="day-card">
+            <div class="day-header">Day 7: Departure and Last-Minute Shopping</div>
+            <div class="timeline-item">🌅 <b>9:00 AM</b> Last-minute shopping</div>
+            <div class="timeline-item">🍽️ <b>12:00 PM</b> Lunch at Fazer Café ($10-$20)</div>
+            <div class="timeline-item">🌆 <b>2:00 PM</b> Departure</div>
+            <div class="timeline-item">🌙 <b>7:00 PM</b> Arrive home</div>
+        </div>
+    </div>
+    <div class="food-section">
+        <h1>🍴 Local Food & Restaurants</h1>
+        <div class="food-grid">
+            <div class="food-card">
+                <div class="food-icon">🍴</div>
+                <div><b>Karjalanpiirakka</b> ($5-$7)</div>
+            </div>
+            <div class="food-card">
+                <div class="food-icon">🍲</div>
+                <div><b>Salmon Soup</b> ($15-$20)</div>
+            </div>
+            <div class="food-card">
+                <div class="food-icon">🍜</div>
+                <div><b>Reindeer Stew</b> ($20-$25)</div>
+            </div>
+        </div>
+    </div>
+    <div class="tips-section">
+        <h1>💡 Practical Tips</h1>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <div class="tip-icon" style="font-size:2.5rem">🚇</div>
+                <h3>Transport</h3>
+                <p>Helsinki has an efficient public transportation system, including buses, trams, and metro lines (single ticket: $3-$5, day ticket: $10-$15).</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon" style="font-size:2.5rem">🔒</div>
+                <h3>Safety</h3>
+                <p>Helsinki is a safe city, with low crime rates (take normal precautions to protect yourself and your belongings).</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon" style="font-size:2.5rem">💱</div>
+                <h3>Currency</h3>
+                <p>Euro (€) is the local currency, and credit cards are widely accepted (ATMs: $5-$10 per withdrawal).</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon" style="font-size:2.5rem">🗣️</div>
+                <h3>Language</h3>
+                <p>Finnish and Swedish are the official languages, but English is widely spoken (many signs and menus are translated into English).</p>
+            </div>
+        </div>
+    </div>
+    <div class="cost-table">
+        <h1>💰 Cost Summary</h1>
+        <table style="width:100%;border-collapse:collapse;border-radius:15px;overflow:hidden">
+            <thead>
+                <tr style="background:#2c3e50;color:white">
+                    <th style="padding:15px;text-align:left">Category</th>
+                    <th style="padding:15px;text-align:left">Daily Cost</th>
+                    <th style="padding:15px;text-align:left">Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="background:#f8f9fa">
+                    <td style="padding:15px">🏨 Accommodation</td>
+                    <td style="padding:15px">$30-$50</td>
+                    <td style="padding:15px">$210-$350</td>
+                </tr>
+                <tr style="background:white">
+                    <td style="padding:15px">🍽️ Food</td>
+                    <td style="padding:15px">$15-$25</td>
+                    <td style="padding:15px">$105-$175</td>
+                </tr>
+                <tr style="background:#f8f9fa">
+                    <td style="padding:15px">🚇 Transportation</td>
+                    <td style="padding:15px">$3-$5</td>
+                    <td style="padding:15px">$21-$35</td>
+                </tr>
+                <tr style="background:white">
+                    <td style="padding:15px">🏛️ Attractions</td>
+                    <td style="padding:15px">$10-$20</td>
+                    <td style="padding:15px">$70-$140</td>
+                </tr>
+                <tr style="background:#f8f9fa">
+                    <td style="padding:15px">🛍️ Miscellaneous</td>
+                    <td style="padding:15px">$20-$50</td>
+                    <td style="padding:15px">$140-$350</td>
+                </tr>
+                <tr style="background:#27ae60;color:white;font-weight:bold">
+                    <td style="padding:15px">💵 Grand Total</td>
+                    <td style="padding:15px">-</td>
+                    <td style="padding:15px">$546-$1,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="footer">
+        <p>🌍 Generated by AI Travel Planner</p>
+        <p>⚡ Powered by CrewAI Multi-Agent System</p>
+    </div>
+</body>
+</html>
